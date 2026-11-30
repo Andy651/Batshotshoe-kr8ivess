@@ -1,0 +1,196 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f4f4f4;
+color:#333;
+line-height:1.7;
+}
+
+header{
+background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.75)),
+url("https://www.bing.com/images/blob?bcid=RJywHS6KAiAKCoi5.EUSb78fMKtiRO9u98E");
+background-size:cover;
+background-position:center;
+height:85vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+
+header h1{
+font-size:3.5rem;
+margin-bottom:10px;
+}
+
+header p{
+font-size:1.2rem;
+max-width:800px;
+margin:auto;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#ff6a00;
+color:white;
+text-decoration:none;
+font-weight:bold;
+border-radius:30px;
+transition:.3s;
+}
+
+.btn:hover{
+background:#e55d00;
+}
+
+nav{
+background:#111;
+padding:15px;
+position:sticky;
+top:0;
+z-index:999;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+flex-wrap:wrap;
+}
+
+nav li{
+margin:10px 20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:600;
+}
+
+nav a:hover{
+color:#ff6a00;
+}
+
+section{
+max-width:1200px;
+margin:auto;
+padding:70px 20px;
+}
+
+h2{
+font-size:2rem;
+margin-bottom:20px;
+color:#111;
+position:relative;
+}
+
+h2::after{
+content:"";
+display:block;
+width:80px;
+height:4px;
+background:#ff6a00;
+margin-top:8px;
+}
+
+.about{
+font-size:17px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card h3{
+color:#ff6a00;
+margin-bottom:15px;
+}
+
+.process{
+background:#111;
+color:white;
+padding:60px 20px;
+}
+
+.process h2{
+color:white;
+}
+
+.process ol{
+margin-left:20px;
+margin-top:20px;
+}
+
+.process li{
+margin-bottom:15px;
+}
+
+.list{
+columns:2;
+margin-top:20px;
+}
+
+.list li{
+margin-bottom:10px;
+}
+
+.cta{
+background:#ff6a00;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.cta h2{
+color:white;
+}
+
+.cta h2::after{
+background:white;
+margin:auto;
+}
+
+footer{
+background:#111;
+color:#ddd;
+text-align:center;
+padding:30px;
+}
+
+@media(max-width:768px){
+
+header h1{
+font-size:2.4rem;
+}
+
+.list{
+columns:1;
+}
+
+}
